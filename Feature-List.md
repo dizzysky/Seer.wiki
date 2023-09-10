@@ -1,4 +1,4 @@
-### Feature List
+
 Seer is a photo-sharing platform that allows users to upload, view, and manage photographs, organize them into albums, and interact through comments and tags.
 
 1. **Hosting**
