@@ -1,6 +1,3 @@
-
-I apologize for the oversight. Here's the sample state for Seer, enclosed with triple backticks to ensure it appears as a JavaScript code snippet:
-
 ```javascript
 {
 "entities": {
