@@ -1,6 +1,6 @@
 ### Postgres Database Schema
 
-#### users
+#### `users`
 
 | column name      | data type | details                             |
 | ---------------- | --------- | ----------------------------------- |
@@ -20,7 +20,7 @@
 - has_many :comments
 - has_many :tags
 
-#### photos
+#### `photos`
 
 | column name   | data type | details                                      |
 | ------------- | --------- | -------------------------------------------- |
@@ -34,7 +34,7 @@
 - index on uploader_id
 - belongs_to :uploader
 
-#### albums
+#### `albums`
 
 | column name   | data type | details                                      |
 | ------------- | --------- | -------------------------------------------- |
@@ -48,7 +48,7 @@
 - index on creator_id
 - belongs_to :creator
 
-#### comments
+#### `comments`
 
 | column name   | data type | details                                      |
 | ------------- | --------- | -------------------------------------------- |
@@ -66,7 +66,7 @@
 - belongs_to :author
 - belongs_to :photo
 
-#### tags
+#### `tags`
 
 | column name   | data type | details                                      |
 | ------------- | --------- | -------------------------------------------- |
