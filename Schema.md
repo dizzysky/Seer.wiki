@@ -2,7 +2,7 @@
 
 #### `users`
 
-| column name      | data type | details                             |
+|  `column_name`     | `data_type` | `details`                       |
 | ---------------- | --------- | ----------------------------------- |
 | id               | bigint    | not null, primary key               |
 | username         | string    | not null, indexed, unique           |
@@ -22,7 +22,7 @@
 
 #### `photos`
 
-| column name   | data type | details                                      |
+|  `column_name`| `data_type'| `details`                                   |
 | ------------- | --------- | -------------------------------------------- |
 | id            | bigint    | not null, primary key                        |
 | caption       | string    | optional                                     |
@@ -36,7 +36,7 @@
 
 #### `albums`
 
-| column name   | data type | details                                      |
+|  `column_name`     | `data_type` | `details`                       |
 | ------------- | --------- | -------------------------------------------- |
 | id            | bigint    | not null, primary key                        |
 | title         | string    | not null                                     |
@@ -50,7 +50,7 @@
 
 #### `comments`
 
-| column name   | data type | details                                      |
+|  `column_name`     | `data_type` | `details`                       |
 | ------------- | --------- | -------------------------------------------- |
 | id            | bigint    | not null, primary key                        |
 | body          | string    | not null                                     |
@@ -68,7 +68,7 @@
 
 #### `tags`
 
-| column name   | data type | details                                      |
+|  `column_name`     | `data_type` | `details`                       |
 | ------------- | --------- | -------------------------------------------- |
 | id            | bigint    | not null, primary key                        |
 | name          | string    | not null                                     |
