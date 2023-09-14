@@ -3,17 +3,17 @@ Seer is a photo-sharing platform that allows users to upload, view, and manage p
 
 1. **Hosting**
 
-2. **New account creation, login, and guest/demo login**
+2. **New account creation, login, and guest/demo login** ( ~3 days, by 09/18)
    - Users can sign up, sign in, and log out
    - Users can use a demo login to try the site
    - Some features are restricted until users log in (creating albums, uploading photos, etc.)
 
-3. **Photos - CRUD**
+3. **Photos - CRUD** (~2 days)
    - Logged-in users can upload new photos
    - Users can view a list of uploaded photos
    - Logged-in users can edit or delete their own photos
 
-4. **Albums - CRUD**
+4. **Albums - CRUD** (~2 days)
    - Logged-in users can create new albums
    - Users can view a list of albums
    - Logged-in users can edit or delete their own albums
