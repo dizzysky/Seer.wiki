@@ -1,6 +1,6 @@
 ## HTML
 
-- GET `/` 
+- GET `/`
   - StaticPagesController#FrontendIndex
 
 ## API Endpoints
@@ -8,7 +8,7 @@
 ### Users
 
 - GET `/api/users`
-  - returns the user information for profile displays and the User Search feature
+  - returns user information
 - POST `/api/users`
   - sign up
 
@@ -24,41 +24,41 @@
 ### Photos
 
 - GET `/api/photos`
-  - returns relevant photos (filtered by data/params)
-- GET `/api/photos/:id`
-  - returns specific photo
+  - returns photos
+- GET `/api/photos/:photo_id`
+  - returns a specific photo
 - POST `/api/photos`
   - upload a photo
-- PATCH `/api/photos/:id`
+- PATCH `/api/photos/:photo_id`
   - edit a photo
-- DELETE `/api/photos/:id`
+- DELETE `/api/photos/:photo_id`
   - remove a photo
 
 ### Albums
 
 - GET `/api/albums`
-  - returns relevant albums (filtered by data/params)
-- GET `/api/albums/:id`
-  - returns specific album
+  - returns albums
+- GET `/api/albums/:album_id`
+  - returns a specific album
 - POST `/api/albums`
   - create an album
-- PATCH `/api/albums/:id`
+- PATCH `/api/albums/:album_id`
   - edit an album
-- DELETE `/api/albums/:id`
+- DELETE `/api/albums/:album_id`
   - remove an album
 
 ### Comments
 
 - POST `/api/comments`
   - post a comment
-- DELETE `/api/comments/:id`
+- DELETE `/api/comments/:comment_id`
   - delete a comment
 
 ### Tags
 
 - GET `/api/tags`
-  - returns tags for photos
+  - returns tags
 - POST `/api/tags`
   - create a tag
-- DELETE `/api/tags/:id`
+- DELETE `/api/tags/:tag_id`
   - delete a tag
