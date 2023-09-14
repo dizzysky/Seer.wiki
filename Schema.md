@@ -22,7 +22,7 @@
 
 #### `photos`
 
-|  `column_name`| `data_type'| `details`                                   |
+|  `column_name`| `data_type`| `details`                                   |
 | ------------- | --------- | -------------------------------------------- |
 | id            | bigint    | not null, primary key                        |
 | caption       | string    | optional                                     |
