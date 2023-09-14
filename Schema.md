@@ -27,6 +27,7 @@
 | id            | bigint    | not null, primary key                        |
 | caption       | string    | optional                                     |
 | uploader_id   | integer   | not null, indexed, foreign key               |
+| album_id      | bigint    | optional                                     |
 | created_at    | datetime  | not null                                     |
 | updated_at    | datetime  | not null                                     |
 
